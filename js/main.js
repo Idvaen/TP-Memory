@@ -82,6 +82,8 @@ function retour_image() {
   id_arr[0].src = `images/dos.jpg`;
   id_arr[1].src = `images/dos.jpg`;
   id_arr = [];
+
+  //Pour cacher
   let temp_img = document.getElementById("image_temp");
   temp_img.innerHTML = '<span id="image_temp"></span>'
 }
