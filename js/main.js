@@ -13,6 +13,7 @@ let addImage;
 // id_arr - variable pour tableaux temporaire et verification
 let id_arr = [];
 
+let image_temp = document.getElementById("image_temp");
 //Melanger le plateau
 shuffle_tabl(tableaux);
 
@@ -49,6 +50,12 @@ function jeu_memory(event) {
     if (id_arr.length == 2) {
       //Timer
       setTimeout(retour_image, 500);
+      let temp_img = document.createElement("img");
+      temp_img.setAttribute("src", `images/dos.jpg`);
+      temp_img.setAttribute("id", `temp_img`);
+      image_temp.appendChild(temp_img);
+      // retour_image();
+      // temp_img.innerHTML = '<img src="images/dos.jpg" id="temp_img">';
     }
   }
   // Si gagner alert("GAGNER")
@@ -75,6 +82,8 @@ function retour_image() {
   id_arr[0].src = `images/dos.jpg`;
   id_arr[1].src = `images/dos.jpg`;
   id_arr = [];
+  let temp_img = document.getElementById("image_temp");
+  temp_img.innerHTML = '<span id="image_temp"></span>'
 }
 
 /**

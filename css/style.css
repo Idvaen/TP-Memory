@@ -12,7 +12,7 @@ div {
   text-align: center;
 }
 
-img {
+div img {
   margin: auto;
   width: 24%;
   max-width: 600px;
@@ -23,4 +23,22 @@ img {
   flex-direction: column;
   width: 30%;
   margin-top: 15px;
+}
+
+#temp_img {
+  /* width: max-content; */
+  width: 100%;
+  /* position: fixed; */
+  /* border: 2px solid green; */
+  margin: auto;
+  /* color: rgba(26, 124, 124, 0); */
+  opacity: 0;
+}
+
+span{
+  /* border: 2px solid red; */
+  width: 60%;
+  position: fixed;
+  text-align: center;
+  max-height: 800px;
 }
